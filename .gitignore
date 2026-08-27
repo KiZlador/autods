@@ -41,3 +41,6 @@ state/*.parquet
 # Тестовые файлы (оставь test_data.csv, если хочешь показать пример, но большие данные игнорируем)
 *.xlsx
 *.db
+# Test files
+test.md
+test_data.csv
