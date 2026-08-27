@@ -1,0 +1,43 @@
+# Виртуальное окружение
+venv/
+env/
+
+# Python кэш и сборка
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Артефакты и пользовательские данные (не должны попадать в публичный репо)
+artifacts/
+my_custom_chart/
+state/checkpoint*.json
+state/*.parquet
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Тестовые файлы (оставь test_data.csv, если хочешь показать пример, но большие данные игнорируем)
+*.xlsx
+*.db
